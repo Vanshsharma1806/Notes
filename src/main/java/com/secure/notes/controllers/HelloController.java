@@ -1,4 +1,4 @@
-package com.secure.notes.controller;
+package com.secure.notes.controllers;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -9,6 +9,11 @@ public class HelloController {
     @GetMapping("/hello")
     public String hello(){
         return "hello from springboot";
+    }
+
+    @GetMapping("/hey")
+    public String hey(){
+        return "hey from springboot";
     }
 
 }
